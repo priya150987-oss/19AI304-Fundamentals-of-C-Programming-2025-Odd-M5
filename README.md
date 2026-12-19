@@ -38,8 +38,47 @@
   - **Step 11.2:** Print the swapped values (affects actual parameters).
 ### Step 12: 
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+// Function 1: Call by Value (receives copies of the integers)
+void swapByValue(int a, int b) {
+    int temp = a;
+    a = b;
+    b = temp;
+    printf("Inside swapByValue -> a = %d, b = %d\n", a, b);
+}
+
+// Function 2: Call by Reference in C (receives memory addresses via pointers)
+void swapByReference(int *a, int *b) {
+    int temp = *a;
+    *a = *b;
+    *b = temp;
+    printf("Inside swapByReference -> *a = %d, *b = %d\n", *a, *b);
+}
+
+int main() {
+    int x, y;
+
+    printf("Enter first integer: ");
+    scanf("%d", &x);
+
+    printf("Enter second integer: ");
+    scanf("%d", &y);
+
+    printf("\nInitial values in main -> x = %d, y = %d\n\n", x, y);
+
+    // Demonstrating Call by Value
+    swapByValue(x, y);
+    printf("After swapByValue in main -> x = %d, y = %d\n\n", x, y);
+
+    // Demonstrating Call by Reference
+    swapByReference(&x, &y);
+    printf("After swapByReference in main -> x = %d, y = %d\n", x, y);
+
+    return 0;
+}
+# Output:<img width="1152" height="864" alt="image" src="https://github.com/user-attachments/assets/607ef743-8afa-4ad4-bcdc-2dbccc942dc6" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -76,8 +115,47 @@
  - **Step 9.2:** Otherwise, return `fibo(x - 1) + fibo(x - 2)`.  
 ### Step 10:
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+// Function 1: Call by Value (receives copies of the integers)
+void swapByValue(int a, int b) {
+    int temp = a;
+    a = b;
+    b = temp;
+    printf("Inside swapByValue -> a = %d, b = %d\n", a, b);
+}
+
+// Function 2: Call by Reference in C (receives memory addresses via pointers)
+void swapByReference(int *a, int *b) {
+    int temp = *a;
+    *a = *b;
+    *b = temp;
+    printf("Inside swapByReference -> *a = %d, *b = %d\n", *a, *b);
+}
+
+int main() {
+    int x, y;
+
+    printf("Enter first integer: ");
+    scanf("%d", &x);
+
+    printf("Enter second integer: ");
+    scanf("%d", &y);
+
+    printf("\nInitial values in main -> x = %d, y = %d\n\n", x, y);
+
+    // Demonstrating Call by Value
+    swapByValue(x, y);
+    printf("After swapByValue in main -> x = %d, y = %d\n\n", x, y);
+
+    // Demonstrating Call by Reference
+    swapByReference(&x, &y);
+    printf("After swapByReference in main -> x = %d, y = %d\n", x, y);
+
+    return 0;
+}
+# Output:<img width="1152" height="864" alt="image" src="https://github.com/user-attachments/assets/5d2f946f-aea7-4102-904a-632312c6941d" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -118,8 +196,47 @@ Thus, the program was implemented and executed successfully, and the required ou
   - **Step 11.4:** Recursively call `printEvenOdd(cur + 2, limit)` to print the next number.
 ### Step 12:
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+// Function 1: Call by Value (receives copies of the integers)
+void swapByValue(int a, int b) {
+    int temp = a;
+    a = b;
+    b = temp;
+    printf("Inside swapByValue -> a = %d, b = %d\n", a, b);
+}
+
+// Function 2: Call by Reference in C (receives memory addresses via pointers)
+void swapByReference(int *a, int *b) {
+    int temp = *a;
+    *a = *b;
+    *b = temp;
+    printf("Inside swapByReference -> *a = %d, *b = %d\n", *a, *b);
+}
+
+int main() {
+    int x, y;
+
+    printf("Enter first integer: ");
+    scanf("%d", &x);
+
+    printf("Enter second integer: ");
+    scanf("%d", &y);
+
+    printf("\nInitial values in main -> x = %d, y = %d\n\n", x, y);
+
+    // Demonstrating Call by Value
+    swapByValue(x, y);
+    printf("After swapByValue in main -> x = %d, y = %d\n\n", x, y);
+
+    // Demonstrating Call by Reference
+    swapByReference(&x, &y);
+    printf("After swapByReference in main -> x = %d, y = %d\n", x, y);
+
+    return 0;
+}
+# Output:<img width="1152" height="864" alt="image" src="https://github.com/user-attachments/assets/57ce6566-f55f-48a3-930c-65c2cc8049c4" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -160,8 +277,47 @@ Thus, the program was implemented and executed successfully, and the required ou
   Call `free(ptr);` to release the memory allocated by `calloc()`.
 ### Step 11:
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+// Function 1: Call by Value (receives copies of the integers)
+void swapByValue(int a, int b) {
+    int temp = a;
+    a = b;
+    b = temp;
+    printf("Inside swapByValue -> a = %d, b = %d\n", a, b);
+}
+
+// Function 2: Call by Reference in C (receives memory addresses via pointers)
+void swapByReference(int *a, int *b) {
+    int temp = *a;
+    *a = *b;
+    *b = temp;
+    printf("Inside swapByReference -> *a = %d, *b = %d\n", *a, *b);
+}
+
+int main() {
+    int x, y;
+
+    printf("Enter first integer: ");
+    scanf("%d", &x);
+
+    printf("Enter second integer: ");
+    scanf("%d", &y);
+
+    printf("\nInitial values in main -> x = %d, y = %d\n\n", x, y);
+
+    // Demonstrating Call by Value
+    swapByValue(x, y);
+    printf("After swapByValue in main -> x = %d, y = %d\n\n", x, y);
+
+    // Demonstrating Call by Reference
+    swapByReference(&x, &y);
+    printf("After swapByReference in main -> x = %d, y = %d\n", x, y);
+
+    return 0;
+}
+# Output:<img width="1152" height="864" alt="image" src="https://github.com/user-attachments/assets/c4bc61ad-fda0-4fd2-b704-c4e98124352d" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -196,7 +352,46 @@ Thus, the program was implemented and executed successfully, and the required ou
   Return to the `main()` function after displaying the array.
 ### Step 10:
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+// Function 1: Call by Value (receives copies of the integers)
+void swapByValue(int a, int b) {
+    int temp = a;
+    a = b;
+    b = temp;
+    printf("Inside swapByValue -> a = %d, b = %d\n", a, b);
+}
+
+// Function 2: Call by Reference in C (receives memory addresses via pointers)
+void swapByReference(int *a, int *b) {
+    int temp = *a;
+    *a = *b;
+    *b = temp;
+    printf("Inside swapByReference -> *a = %d, *b = %d\n", *a, *b);
+}
+
+int main() {
+    int x, y;
+
+    printf("Enter first integer: ");
+    scanf("%d", &x);
+
+    printf("Enter second integer: ");
+    scanf("%d", &y);
+
+    printf("\nInitial values in main -> x = %d, y = %d\n\n", x, y);
+
+    // Demonstrating Call by Value
+    swapByValue(x, y);
+    printf("After swapByValue in main -> x = %d, y = %d\n\n", x, y);
+
+    // Demonstrating Call by Reference
+    swapByReference(&x, &y);
+    printf("After swapByReference in main -> x = %d, y = %d\n", x, y);
+
+    return 0;
+}
+# Output:<img width="1152" height="864" alt="image" src="https://github.com/user-attachments/assets/22a56650-8e48-4b0f-ad6a-a6a2b51de75f" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
